@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @smfatima3
+- 👋 Hi, I’m Maryam
 - 👀 I’m interested in Machine learning, Cosmology, and Harry Potter
 - 🌱 I’m currently learning Quantum Machine Learning 
 - 💞️ I’m looking to collaborate on Distributed Infrastructure and Mechanistic Interpretability
